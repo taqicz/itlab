@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "Ricky Irtama"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1752663072513,
+      "content": "selamat sore mas, maaf ganggu waktunya, mau nanya, mas nya kwrja di jne tempeh a??",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Ricky Irtama",
+  "is_still_participant": true,
+  "thread_path": "inbox/rickyirtama_1259964195571906",
+  "magic_words": [
+    
+  ]
+}

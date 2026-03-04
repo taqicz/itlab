@@ -1,0 +1,64 @@
+{
+  "participants": [
+    {
+      "name": "rafzhor"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "rafzhor",
+      "timestamp_ms": 1761027758261,
+      "content": "suwun taq",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "rafzhor",
+      "timestamp_ms": 1761027754056,
+      "content": "hmm",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1761027713200,
+      "content": "You sent an attachment.",
+      "share": {
+        "link": "https://www.instagram.com/p/DP-nnjsEepe/?carousel_share_child_media_id=3746606175770241901_1744064176",
+        "share_text": "",
+        "original_content_owner": "em_ubofficial"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "rafzhor",
+      "timestamp_ms": 1759140117208,
+      "content": "saget nopo nggeh\u00f0\u009f\u00a4\u00a3\u00f0\u009f\u00a4\u00a3",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "taqitalenta"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1759140082162,
+      "content": "You sent an attachment.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "rafzhor",
+  "is_still_participant": true,
+  "thread_path": "inbox/rafzhor_1757986118926561",
+  "magic_words": [
+    
+  ]
+}

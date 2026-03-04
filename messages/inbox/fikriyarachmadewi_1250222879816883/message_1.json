@@ -1,0 +1,58 @@
+{
+  "participants": [
+    {
+      "name": "\u00f0\u009d\u0091\u00ad\u00f0\u009d\u0092\u008a\u00f0\u009d\u0092\u008c\u00f0\u009d\u0092\u0093\u00f0\u009d\u0092\u008a\u00f0\u009d\u0092\u009a\u00f0\u009d\u0092\u0082 \u00f0\u009d\u0091\u00b9\u00f0\u009d\u0092\u0082\u00f0\u009d\u0092\u0084\u00f0\u009d\u0092\u0089\u00f0\u009d\u0092\u008e\u00f0\u009d\u0092\u0082 \u00f0\u009d\u0091\u00ab\u00f0\u009d\u0092\u0086\u00f0\u009d\u0092\u0098\u00f0\u009d\u0092\u008a"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00f0\u009d\u0091\u00ad\u00f0\u009d\u0092\u008a\u00f0\u009d\u0092\u008c\u00f0\u009d\u0092\u0093\u00f0\u009d\u0092\u008a\u00f0\u009d\u0092\u009a\u00f0\u009d\u0092\u0082 \u00f0\u009d\u0091\u00b9\u00f0\u009d\u0092\u0082\u00f0\u009d\u0092\u0084\u00f0\u009d\u0092\u0089\u00f0\u009d\u0092\u008e\u00f0\u009d\u0092\u0082 \u00f0\u009d\u0091\u00ab\u00f0\u009d\u0092\u0086\u00f0\u009d\u0092\u0098\u00f0\u009d\u0092\u008a",
+      "timestamp_ms": 1766355848477,
+      "content": "Thankss taqiii, sehat sehatt\u00f0\u009f\u00ab\u00b0",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "taqitalenta"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766348296116,
+      "content": "selamat wisuda kak fikriya \u00f0\u009f\u00a4\u0099",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00f0\u009d\u0091\u00ad\u00f0\u009d\u0092\u008a\u00f0\u009d\u0092\u008c\u00f0\u009d\u0092\u0093\u00f0\u009d\u0092\u008a\u00f0\u009d\u0092\u009a\u00f0\u009d\u0092\u0082 \u00f0\u009d\u0091\u00b9\u00f0\u009d\u0092\u0082\u00f0\u009d\u0092\u0084\u00f0\u009d\u0092\u0089\u00f0\u009d\u0092\u008e\u00f0\u009d\u0092\u0082 \u00f0\u009d\u0091\u00ab\u00f0\u009d\u0092\u0086\u00f0\u009d\u0092\u0098\u00f0\u009d\u0092\u008a",
+      "timestamp_ms": 1752504505632,
+      "content": "Thank you taqi taqiii, pasti cinlok mmd",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "taqitalenta"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1752503718154,
+      "content": "selamat kakkk",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00f0\u009d\u0091\u00ad\u00f0\u009d\u0092\u008a\u00f0\u009d\u0092\u008c\u00f0\u009d\u0092\u0093\u00f0\u009d\u0092\u008a\u00f0\u009d\u0092\u009a\u00f0\u009d\u0092\u0082 \u00f0\u009d\u0091\u00b9\u00f0\u009d\u0092\u0082\u00f0\u009d\u0092\u0084\u00f0\u009d\u0092\u0089\u00f0\u009d\u0092\u008e\u00f0\u009d\u0092\u0082 \u00f0\u009d\u0091\u00ab\u00f0\u009d\u0092\u0086\u00f0\u009d\u0092\u0098\u00f0\u009d\u0092\u008a",
+  "is_still_participant": true,
+  "thread_path": "inbox/fikriyarachmadewi_1250222879816883",
+  "magic_words": [
+    
+  ]
+}

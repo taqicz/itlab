@@ -1,0 +1,26 @@
+{
+  "text_post_app_text_posts": [
+    {
+      "media": [
+        {
+          "uri": "",
+          "creation_timestamp": 1754466859,
+          "media_metadata": {
+            "camera_metadata": {
+              "has_camera_metadata": false
+            }
+          },
+          "title": "kocak lu",
+          "cross_post_source": {
+            "source_app": "FB"
+          },
+          "text_app_post": {
+            "reply_control": "parent_post_author_only",
+            "geo_gated_country_list": "",
+            "is_reply": true
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "participants": [
+    {
+      "name": "\u00e1\u00b4\u00a2\u00e1\u00b4\u0080\u00c9\u00aa\u00c9\u00b4\u00e1\u00b4\u0080\u00ca\u009f \u00c9\u00aa\u00ca\u009f\u00e1\u00b4\u008d\u00c9\u00aa \u00f0\u009f\u008c\u0083"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00e1\u00b4\u00a2\u00e1\u00b4\u0080\u00c9\u00aa\u00c9\u00b4\u00e1\u00b4\u0080\u00ca\u009f \u00c9\u00aa\u00ca\u009f\u00e1\u00b4\u008d\u00c9\u00aa \u00f0\u009f\u008c\u0083",
+      "timestamp_ms": 1759922129265,
+      "content": "Tqq\u00e2\u0080\u00a6",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1759922095685,
+      "content": "gws",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00e1\u00b4\u00a2\u00e1\u00b4\u0080\u00c9\u00aa\u00c9\u00b4\u00e1\u00b4\u0080\u00ca\u009f \u00c9\u00aa\u00ca\u009f\u00e1\u00b4\u008d\u00c9\u00aa \u00f0\u009f\u008c\u0083",
+      "timestamp_ms": 1759918849261,
+      "photos": [
+        {
+          "uri": "your_instagram_activity/messages/inbox/1133426121384650/photos/1284388040041755.jpg",
+          "creation_timestamp": 1759918847
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00e1\u00b4\u00a2\u00e1\u00b4\u0080\u00c9\u00aa\u00c9\u00b4\u00e1\u00b4\u0080\u00ca\u009f \u00c9\u00aa\u00ca\u009f\u00e1\u00b4\u008d\u00c9\u00aa \u00f0\u009f\u008c\u0083",
+      "timestamp_ms": 1759918848086,
+      "content": "It's real, I just cashed out 3k$",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00e1\u00b4\u00a2\u00e1\u00b4\u0080\u00c9\u00aa\u00c9\u00b4\u00e1\u00b4\u0080\u00ca\u009f \u00c9\u00aa\u00ca\u009f\u00e1\u00b4\u008d\u00c9\u00aa \u00f0\u009f\u008c\u0083",
+  "is_still_participant": true,
+  "thread_path": "inbox/1133426121384650",
+  "magic_words": [
+    
+  ]
+}

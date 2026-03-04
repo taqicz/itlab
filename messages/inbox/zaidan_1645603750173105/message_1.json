@@ -1,0 +1,130 @@
+{
+  "participants": [
+    {
+      "name": "zaidan"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1744297592852,
+      "content": "lah aku bar ko kono",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "zaidan",
+      "timestamp_ms": 1742045693890,
+      "content": "haloo mas taqi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1742033243554,
+      "content": "dann",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "zaidan",
+      "timestamp_ms": 1741180892680,
+      "content": "yoii",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1741180883680,
+      "content": "suwun2 yaa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1741180881059,
+      "content": "ohh okeokee siap",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "zaidan",
+      "timestamp_ms": 1741180869585,
+      "content": "tarawih kan itungannya sunnah bang",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "zaidan",
+      "timestamp_ms": 1741180863282,
+      "content": "bolee",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1741180824683,
+      "content": "ta kudu jamaah",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1741180822299,
+      "content": "traweh i boleh sendirian ga se",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1741180817804,
+      "content": "eh",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "zaidan",
+      "timestamp_ms": 1741180764715,
+      "content": "piye piye",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "zaidan",
+      "timestamp_ms": 1741180761128,
+      "content": "waalaikumsalam mas",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "zaidan",
+      "timestamp_ms": 1741180757372,
+      "content": "oeoeoe",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1741180523879,
+      "content": "assalamualaikum",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1741180520553,
+      "content": "zaroobb",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "zaidan",
+  "is_still_participant": true,
+  "thread_path": "inbox/zaidan_1645603750173105",
+  "magic_words": [
+    
+  ]
+}

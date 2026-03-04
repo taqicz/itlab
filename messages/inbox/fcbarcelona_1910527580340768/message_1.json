@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "FC Barcelona"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1761749500104,
+      "content": "seng genah latianmu",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "FC Barcelona",
+  "is_still_participant": true,
+  "thread_path": "inbox/fcbarcelona_1910527580340768",
+  "magic_words": [
+    
+  ]
+}

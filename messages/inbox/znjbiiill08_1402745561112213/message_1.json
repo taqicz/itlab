@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "znjbiiill.08"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "znjbiiill.08",
+      "timestamp_ms": 1754823894022,
+      "content": "wihh salting aku dipuji ganteng ub",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1754812473145,
+      "content": "gantengnyaoi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "znjbiiill.08",
+      "timestamp_ms": 1741413624282,
+      "content": "opo qi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1741409175810,
+      "content": "bil",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "znjbiiill.08",
+  "is_still_participant": true,
+  "thread_path": "inbox/znjbiiill08_1402745561112213",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "participants": [
+    {
+      "name": "DPM FILKOM UB"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "DPM FILKOM UB",
+      "timestamp_ms": 1767453128373,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "DPM FILKOM UB",
+      "timestamp_ms": 1762335967275,
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "taqitalenta"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "DPM FILKOM UB",
+      "timestamp_ms": 1762335951224,
+      "content": "WKKWKWKWK",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1762335930665,
+      "content": "ss -> menfess",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1762335927030,
+      "content": "wih",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "DPM FILKOM UB",
+      "timestamp_ms": 1762335883672,
+      "content": "Gamau",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1762335868797,
+      "content": "tag min",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "DPM FILKOM UB",
+      "timestamp_ms": 1757089617946,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "DPM FILKOM UB",
+      "timestamp_ms": 1751968254393,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "DPM FILKOM UB",
+      "timestamp_ms": 1745582326594,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "DPM FILKOM UB",
+      "timestamp_ms": 1743058905908,
+      "share": {
+        "link": "https://www.instagram.com/stories/dpmfilkomub/3597351978395415532"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "DPM FILKOM UB",
+      "timestamp_ms": 1742315868810,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "DPM FILKOM UB",
+      "timestamp_ms": 1742315745720,
+      "share": {
+        "link": "https://www.instagram.com/stories/dpmfilkomub/3591113452985232998"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "DPM FILKOM UB",
+  "is_still_participant": true,
+  "thread_path": "inbox/dpmfilkomub_1377007630367339",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "participants": [
+    {
+      "name": "rafi"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1758089835472,
+      "content": "You sent an attachment.",
+      "share": {
+        "link": "https://www.instagram.com/p/DOsVU7HknB6/?carousel_share_child_media_id=3723444775048890474_3174327507",
+        "share_text": "",
+        "original_content_owner": "bemfilkomub"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "rafi",
+      "timestamp_ms": 1756177431102,
+      "content": "grg taq",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1756143102200,
+      "content": "wes daftar sg wingi a wmu",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1756143097634,
+      "content": "iku sing cipta pelita iyo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "rafi",
+      "timestamp_ms": 1756126404414,
+      "content": "terbuka umum a taq",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1756120256797,
+      "content": "You sent an attachment.",
+      "share": {
+        "link": "https://www.instagram.com/p/DNxc1Fa5Ky3/?carousel_share_child_media_id=3706870747262886966_3174327507",
+        "share_text": "",
+        "original_content_owner": "bemfilkomub"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1746883256515,
+      "content": "\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "rafi",
+      "timestamp_ms": 1746882821583,
+      "content": "DPM\u00f0\u009f\u0094\u00a5\u00f0\u009f\u0098\u00b1\u00e2\u009c\u008a\u00f0\u009f\u008f\u00bb\u00f0\u009f\u0099\u008f\u00f0\u009f\u008f\u00bb",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3629419517639808246"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1743164013563,
+      "content": "ngweri wak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "rafi",
+      "timestamp_ms": 1743163224780,
+      "content": "ngeri eg",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3598235683745654821"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1741753302012,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3586409048712716623"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "rafi",
+      "timestamp_ms": 1741751903084,
+      "content": "engko buka e tapi jam 3 heheh",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "taqitalenta"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1741751823045,
+      "content": "siapp",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "rafi",
+      "timestamp_ms": 1741751613752,
+      "content": "mosok gaa\u00f0\u009f\u00a4\u00ad",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "rafi",
+      "timestamp_ms": 1741751606470,
+      "content": "tuku lahh taqq",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "rafi",
+      "timestamp_ms": 1741751601339,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1741750264873,
+      "content": "tagtagg",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "rafi",
+  "is_still_participant": true,
+  "thread_path": "inbox/rafi_847365023326119",
+  "magic_words": [
+    
+  ]
+}

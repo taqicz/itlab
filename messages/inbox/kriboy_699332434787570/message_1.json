@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "kriboy"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "kriboy",
+      "timestamp_ms": 1761724349014,
+      "content": "makasihh taqii",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1761715956549,
+      "content": "hbd qii",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "kriboy",
+  "is_still_participant": true,
+  "thread_path": "inbox/kriboy_699332434787570",
+  "magic_words": [
+    
+  ]
+}

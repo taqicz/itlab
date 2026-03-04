@@ -1,0 +1,66 @@
+{
+  "participants": [
+    {
+      "name": "fckshine"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "fckshine",
+      "timestamp_ms": 1766753948555,
+      "content": "ayoo gohome pora",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "fckshine",
+      "timestamp_ms": 1766753926395,
+      "content": "maksihh boskuu",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "taqitalenta"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766734258019,
+      "content": "hbd buos, ayo dolen",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1752466898933,
+      "content": "waduhai",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "fckshine",
+      "timestamp_ms": 1752426205279,
+      "content": "goes to taiwan \u00f0\u009f\u0087\u00b9\u00f0\u009f\u0087\u00bc",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1752424218562,
+      "content": "nandi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "fckshine",
+  "is_still_participant": true,
+  "thread_path": "inbox/fckshine_1098701088183330",
+  "magic_words": [
+    
+  ]
+}

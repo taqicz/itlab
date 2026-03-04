@@ -1,0 +1,33 @@
+{
+  "participants": [
+    {
+      "name": "aprila"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "aprila",
+      "timestamp_ms": 1766486735048,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766486368891,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3793885054230408354"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "aprila",
+  "is_still_participant": true,
+  "thread_path": "inbox/aprila_1707305047322928",
+  "magic_words": [
+    
+  ]
+}

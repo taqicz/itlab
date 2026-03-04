@@ -1,0 +1,52 @@
+{
+  "participants": [
+    {
+      "name": "nda\u00f0\u009f\u008d\u0092"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "nda\u00f0\u009f\u008d\u0092",
+      "timestamp_ms": 1769672239955,
+      "content": "Wow, makasihh kak\u00f0\u009f\u0098\u008b",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1769671749879,
+      "content": "hbd salma",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "nda\u00f0\u009f\u008d\u0092",
+      "timestamp_ms": 1766286179401,
+      "content": "Bentar kak",
+      "reactions": [
+        {
+          "reaction": "\u00f0\u009f\u0098\u00ae",
+          "actor": "taqitalenta"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766284188012,
+      "content": "oi salma, minta mentahan dong di wa  boleh ga",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "nda\u00f0\u009f\u008d\u0092",
+  "is_still_participant": true,
+  "thread_path": "inbox/nda_1897424314986210",
+  "magic_words": [
+    
+  ]
+}

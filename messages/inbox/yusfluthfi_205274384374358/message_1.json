@@ -1,0 +1,42 @@
+{
+  "participants": [
+    {
+      "name": "yusfluthfi"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "yusfluthfi",
+      "timestamp_ms": 1749124268536,
+      "content": "buasah iki",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1749122324366,
+      "content": "ganteng yo aku",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "yusfluthfi",
+      "timestamp_ms": 1749120093597,
+      "content": "\u00f0\u009f\u00a4\u00a3\u00f0\u009f\u00a4\u00a3\u00f0\u009f\u00a4\u00a3\u00f0\u009f\u00a4\u00a3",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3647532416249878325"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "yusfluthfi",
+  "is_still_participant": true,
+  "thread_path": "inbox/yusfluthfi_205274384374358",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "participants": [
+    {
+      "name": "Yazid Farhan Mutaqqin"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Yazid Farhan Mutaqqin",
+      "timestamp_ms": 1763531237795,
+      "content": "sek yo nak wes mari ujianku kabehh",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1763531214345,
+      "content": "ayok gas",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yazid Farhan Mutaqqin",
+      "timestamp_ms": 1763531046490,
+      "content": "wenakk iki taq",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Yazid Farhan Mutaqqin",
+      "timestamp_ms": 1763531046068,
+      "content": "Yazid sent an attachment.",
+      "share": {
+        "link": "https://www.instagram.com/reel/DPIdTtbE2yG/?id=3731361189067975814_3555792010",
+        "share_text": "Batu bukan cuma soal wisata, tapi juga soal kuliner legendaris!\nBayangin, sate bumbu rujak resep tahun 1947 masih ada sampai sekarang \u00f0\u009f\u00a4\u00af\n\nSatenya jumbo, juicy, bumbunya manis-gurih-pedes\u00e2\u0080\u00a6 cocok banget dipaduin sama rawon atau nasi campur \u00f0\u009f\u00a4\u00a4\n\nDan paling pas ditutup pake susu anget.\n\u00f0\u009f\u0093\u008d: @warungsusubatu - Alun-Alun Kota Batu \n\n#kulinerbatu #alunalunbatu #sate #satebumburujak #kulinerlegendaris",
+        "original_content_owner": "vikyhermawan_"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Yazid Farhan Mutaqqin",
+  "is_still_participant": true,
+  "thread_path": "inbox/yazidfarhanmutaqqin_118069777382269",
+  "magic_words": [
+    
+  ]
+}

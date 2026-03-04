@@ -1,0 +1,47 @@
+{
+  "participants": [
+    {
+      "name": "Fateh"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Fateh",
+      "timestamp_ms": 1766487156787,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766486368753,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3793885054230408354"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Fateh",
+      "timestamp_ms": 1762918329772,
+      "content": "siappp",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1762911649160,
+      "content": "selamat berdinamika",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Fateh",
+  "is_still_participant": true,
+  "thread_path": "inbox/fateh_1464240341629401",
+  "magic_words": [
+    
+  ]
+}

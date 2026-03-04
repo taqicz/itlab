@@ -1,0 +1,85 @@
+{
+  "participants": [
+    {
+      "name": "syauqia"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "syauqia",
+      "timestamp_ms": 1766568422514,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1765701612513,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3787302020593050070"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "syauqia",
+      "timestamp_ms": 1765628234429,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "syauqia",
+      "timestamp_ms": 1755341910010,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1755341265119,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3700393058777802990"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "syauqia",
+      "timestamp_ms": 1755340726410,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1748701474745,
+      "content": "kak minta kakk",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "syauqia",
+      "timestamp_ms": 1748697932073,
+      "share": {
+        "link": "https://www.instagram.com/stories/yeshauqiazs/3644664729154484803"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1748688377548,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3644584567433882056"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "syauqia",
+  "is_still_participant": true,
+  "thread_path": "inbox/syauqia_1462099038524039",
+  "magic_words": [
+    
+  ]
+}

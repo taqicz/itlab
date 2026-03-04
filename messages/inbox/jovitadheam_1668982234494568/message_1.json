@@ -1,0 +1,27 @@
+{
+  "participants": [
+    {
+      "name": "Jovita Dhea M"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1748688378137,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3644584567433882056"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jovita Dhea M",
+  "is_still_participant": true,
+  "thread_path": "inbox/jovitadheam_1668982234494568",
+  "magic_words": [
+    
+  ]
+}

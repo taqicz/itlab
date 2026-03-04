@@ -1,0 +1,49 @@
+{
+  "participants": [
+    {
+      "name": "baqioffside"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "baqioffside",
+      "timestamp_ms": 1751969065205,
+      "content": "oooo cuman dianggep sebagai mbak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1751968714676,
+      "content": "mbakku su",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "baqioffside",
+      "timestamp_ms": 1751951047003,
+      "content": "oooo gitu qi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "baqioffside",
+      "timestamp_ms": 1751951023218,
+      "content": "ooooo gitu",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3671948550880909300"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "baqioffside",
+  "is_still_participant": true,
+  "thread_path": "inbox/baqioffside_807395920764598",
+  "magic_words": [
+    
+  ]
+}

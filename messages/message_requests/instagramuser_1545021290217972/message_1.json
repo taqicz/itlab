@@ -1,0 +1,26 @@
+{
+  "participants": [
+    {
+      "name": "Instagram User"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Instagram User",
+      "timestamp_ms": 1749636667152,
+      "content": "The doctor told me that I don't have much time left because of cancer. I keep thinking about the good times we had together. Not being able to spend the rest of my life with you is my biggest regret in this life.\nIn the remaining time I have, I want to leave quietly. This is my legacy to you. Please keep this information safe.\nhttps://mirddw.vip\nAccount: lucy4281\nPassword: lucy9919\nBalance: 9010015.65USDT",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Instagram User",
+  "is_still_participant": true,
+  "thread_path": "message_requests/instagramuser_1545021290217972",
+  "magic_words": [
+    
+  ],
+  "is_pending": true
+}

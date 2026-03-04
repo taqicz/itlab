@@ -1,0 +1,65 @@
+{
+  "participants": [
+    {
+      "name": "masa depanmu"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "masa depanmu",
+      "timestamp_ms": 1764803403150,
+      "content": "guduk taq",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "masa depanmu",
+      "timestamp_ms": 1764803393925,
+      "content": "iku seng duwe lawu grub",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1764803189225,
+      "content": "pakdemu yo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1764803188295,
+      "content": "You sent an attachment.",
+      "share": {
+        "link": "https://www.instagram.com/reel/DRyJNl0CXoX/?id=3779123553690548759_44788135033",
+        "share_text": "Dulu, beliau hanya anak singkong, berangkat sekolah nyunggi hasil panen, jalan kaki 3 km, bersih-bersih kandang sebelum subuh, termasuk kandang babi. Untuk bisa sekolah saja harus ngenger dan rela bantu-bantu rumah orang.\n\nKini, Pak Parmin Abu Aziz memimpin The Lawu Group, jaringan bisnis wisata dengan lebih dari 34 unit: mulai dari resto, resort, rekreasi, hingga toko oleh-oleh di Tawangmangu dan sekitarnya. Dari Sate Lawu sampai Sakura Hills, semuanya dibangun dengan semangat kolaborasi dan keberkahan.\n\nSimak cerita lengkapnya dalam episode \"Cerita Usaha\" di youtube PecahTelur",
+        "original_content_owner": "pecahtelur.id"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "masa depanmu",
+      "timestamp_ms": 1758626039232,
+      "content": "biasalahh",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1758616026239,
+      "content": "anjai asprak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "masa depanmu",
+  "is_still_participant": true,
+  "thread_path": "inbox/masadepanmu_1333821264671310",
+  "magic_words": [
+    
+  ]
+}

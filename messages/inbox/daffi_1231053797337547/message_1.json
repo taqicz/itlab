@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "daffi"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1762406936810,
+      "content": "lapoo cik",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "daffi",
+  "is_still_participant": true,
+  "thread_path": "inbox/daffi_1231053797337547",
+  "magic_words": [
+    
+  ]
+}

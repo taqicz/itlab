@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "\u00f0\u009d\u0091\u00a9\u00f0\u009d\u0092\u008a\u00f0\u009d\u0092\u0086\u00f0\u009d\u0092\u0086\u00e3\u0082\u00b7\u00ef\u00b8\u008e"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "\u00f0\u009d\u0091\u00a9\u00f0\u009d\u0092\u008a\u00f0\u009d\u0092\u0086\u00f0\u009d\u0092\u0086\u00e3\u0082\u00b7\u00ef\u00b8\u008e",
+      "timestamp_ms": 1746416541310,
+      "content": "knpa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "\u00f0\u009d\u0091\u00a9\u00f0\u009d\u0092\u008a\u00f0\u009d\u0092\u0086\u00f0\u009d\u0092\u0086\u00e3\u0082\u00b7\u00ef\u00b8\u008e",
+      "timestamp_ms": 1746416534927,
+      "content": "oii",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1746412555690,
+      "content": "oi bel nabel",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00f0\u009d\u0091\u00a9\u00f0\u009d\u0092\u008a\u00f0\u009d\u0092\u0086\u00f0\u009d\u0092\u0086\u00e3\u0082\u00b7\u00ef\u00b8\u008e",
+  "is_still_participant": true,
+  "thread_path": "inbox/bieeshi_1133899388003391",
+  "magic_words": [
+    
+  ]
+}

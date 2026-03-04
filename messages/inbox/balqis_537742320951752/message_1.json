@@ -1,0 +1,53 @@
+{
+  "participants": [
+    {
+      "name": "Balqis"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Balqis",
+      "timestamp_ms": 1765779240647,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1765779064803,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3787951767280504563"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Balqis",
+      "timestamp_ms": 1763570973677,
+      "content": "Sambangen aku po o",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Balqis",
+      "timestamp_ms": 1763570973179,
+      "content": "Balqis sent an attachment.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Balqis",
+      "timestamp_ms": 1743410743042,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Balqis",
+  "is_still_participant": true,
+  "thread_path": "inbox/balqis_537742320951752",
+  "magic_words": [
+    
+  ]
+}

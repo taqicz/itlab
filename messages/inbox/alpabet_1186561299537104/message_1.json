@@ -1,0 +1,117 @@
+{
+  "participants": [
+    {
+      "name": "alpabet"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "alpabet",
+      "timestamp_ms": 1766487798208,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766486368758,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3793885054230408354"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "alpabet",
+      "timestamp_ms": 1755849304114,
+      "content": "anjayyy",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1755795084748,
+      "content": "anjai",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "alpabet",
+      "timestamp_ms": 1748000926684,
+      "content": "oalah okeh",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1748000920214,
+      "content": "ndadak lk omong diganti rabu lk gasalah",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1748000907311,
+      "content": "nyante",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1748000904077,
+      "content": "gasido mas",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "alpabet",
+      "timestamp_ms": 1748000850893,
+      "content": "kabari a nek onk opo opo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "alpabet",
+      "timestamp_ms": 1748000838511,
+      "content": "laptop ku rusak sean",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "alpabet",
+      "timestamp_ms": 1748000826980,
+      "content": "hp ku mati",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "alpabet",
+      "timestamp_ms": 1748000808580,
+      "content": "onk pleno a saiki",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "alpabet",
+      "timestamp_ms": 1748000801384,
+      "content": "taqq",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "alpabet",
+      "timestamp_ms": 1748000800003,
+      "content": "taqq",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "alpabet",
+  "is_still_participant": true,
+  "thread_path": "inbox/alpabet_1186561299537104",
+  "magic_words": [
+    
+  ]
+}

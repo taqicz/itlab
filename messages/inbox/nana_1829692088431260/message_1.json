@@ -1,0 +1,65 @@
+{
+  "participants": [
+    {
+      "name": "nana"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1754907048724,
+      "content": "iyekee",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "nana",
+      "timestamp_ms": 1754905069796,
+      "content": "kan perwakilan kui",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1754890117293,
+      "content": "mampuss, ngga iso mbalik tanggal 17 wmuu",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1754890116845,
+      "content": "You sent an attachment.",
+      "share": {
+        "link": "https://www.instagram.com/p/DNM-JGTSWJa/",
+        "share_text": "Sebagai upaya meningkatkan luaran program Mahasiswa Membangun Desa 2025 melalui The 5th Cycle International Conference Program, from Vision to Action: \u00f0\u009f\u008c\u008f\u00e2\u0080\u009cInnovative Youth Leadership for Sustainable Future : Integrating Science, Technology, and Local Wisdom to Accelerate the SDGs\u00e2\u0080\u009d\n\u00f0\u009f\u0093\u0085 13 Agustus 2025\n\u00f0\u009f\u0093\u008d Universitas Brawijaya\n\u00f0\u009f\u0094\u0097 Info lengkap & pendaftaran: Scan QR di poster resmi\n\u00f0\u009f\u0093\u00b2 Follow: @mmdub.official | @drpmub\n\u00f0\u009f\u0093\u00ba Live YouTube: @LPPMUBOFFICIAL\n\n#universitasbrawijaya\n#TemanUB \n#MMDUB2025 \n#SDG's\n#eventkampus",
+        "original_content_owner": "drpmub"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "nana",
+      "timestamp_ms": 1754497927700,
+      "content": "yoee brader",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1754492495065,
+      "content": "gils, seleb ponorogo muncul",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "nana",
+  "is_still_participant": true,
+  "thread_path": "inbox/nana_1829692088431260",
+  "magic_words": [
+    
+  ]
+}

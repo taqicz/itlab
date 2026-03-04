@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Jawadi Ahmad W"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Jawadi Ahmad W",
+      "timestamp_ms": 1753140083556,
+      "content": "Thank you taqii. Tinggal revisi dah. Sorry ini baru bales soal e keturon aku dari jam 8 sampe pagi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1753090840293,
+      "content": "congratss mas jawadii\u00f0\u009f\u0094\u00a5",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Jawadi Ahmad W",
+  "is_still_participant": true,
+  "thread_path": "inbox/jawadiahmadw_1273830694138636",
+  "magic_words": [
+    
+  ]
+}

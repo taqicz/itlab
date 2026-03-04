@@ -1,0 +1,35 @@
+{
+  "participants": [
+    {
+      "name": "pippo"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1751968687048,
+      "content": "mbakku su",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "pippo",
+      "timestamp_ms": 1751957337778,
+      "content": "asek",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3671948550880909300"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "pippo",
+  "is_still_participant": true,
+  "thread_path": "inbox/pippo_1566569624729805",
+  "magic_words": [
+    
+  ]
+}

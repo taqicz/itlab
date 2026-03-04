@@ -1,0 +1,43 @@
+{
+  "participants": [
+    {
+      "name": "Widana Wisnu"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Widana Wisnu",
+      "timestamp_ms": 1763430909280,
+      "content": "Widana sent an attachment.",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "taqitalenta"
+        }
+      ],
+      "share": {
+        "link": "https://www.instagram.com/p/DRLhw2Bky3v/",
+        "share_text": "Memory of You~ \u00f0\u009f\u0092\u0099\u00f0\u009f\u00a4\u008d",
+        "original_content_owner": "widana_59"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Widana Wisnu",
+      "timestamp_ms": 1751031451297,
+      "content": "Widana sent an attachment.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Widana Wisnu",
+  "is_still_participant": true,
+  "thread_path": "inbox/widanawisnu_1404846804232491",
+  "magic_words": [
+    
+  ]
+}

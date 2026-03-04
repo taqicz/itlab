@@ -1,0 +1,56 @@
+{
+  "participants": [
+    {
+      "name": "arfznjabiiil"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1751968679715,
+      "content": "mbakku suu",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "arfznjabiiil",
+      "timestamp_ms": 1751958367904,
+      "content": "ciyee akhir e rekk",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3671948550880909300"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1743424347967,
+      "content": "asw",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "arfznjabiiil",
+      "timestamp_ms": 1743424277716,
+      "content": "sing gamis ireng iku a",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1743421476052,
+      "content": "info yg itu cakep bgt kak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "arfznjabiiil",
+  "is_still_participant": true,
+  "thread_path": "inbox/arfznjabiiil_958265538894406",
+  "magic_words": [
+    
+  ]
+}

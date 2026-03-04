@@ -1,0 +1,63 @@
+{
+  "participants": [
+    {
+      "name": "ghairanrahmad"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "ghairanrahmad",
+      "timestamp_ms": 1751970469294,
+      "content": "kirain",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1751968703466,
+      "content": "mbakku suu",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "ghairanrahmad",
+      "timestamp_ms": 1751953022169,
+      "content": "anjay",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3671948550880909300"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1750833158052,
+      "content": "beh",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "ghairanrahmad",
+      "timestamp_ms": 1750831011983,
+      "content": "mau a bos?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1750829451950,
+      "content": "tengah bawah",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "ghairanrahmad",
+  "is_still_participant": true,
+  "thread_path": "inbox/ghairanrahmad_1277948496935147",
+  "magic_words": [
+    
+  ]
+}

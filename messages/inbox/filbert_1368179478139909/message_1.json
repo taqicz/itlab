@@ -1,0 +1,33 @@
+{
+  "participants": [
+    {
+      "name": "Filbert"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Filbert",
+      "timestamp_ms": 1766496268447,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766486368886,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3793885054230408354"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Filbert",
+  "is_still_participant": true,
+  "thread_path": "inbox/filbert_1368179478139909",
+  "magic_words": [
+    
+  ]
+}

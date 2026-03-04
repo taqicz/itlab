@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "maulana.delrey"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "maulana.delrey",
+      "timestamp_ms": 1769743437073,
+      "content": "pie kabare",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "maulana.delrey",
+      "timestamp_ms": 1769743434528,
+      "content": "opoo qii",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1769739079190,
+      "content": "fadlan..",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "maulana.delrey",
+  "is_still_participant": true,
+  "thread_path": "inbox/maulanadelrey_1737040811016018",
+  "magic_words": [
+    
+  ]
+}

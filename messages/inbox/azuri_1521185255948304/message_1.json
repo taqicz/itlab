@@ -1,0 +1,35 @@
+{
+  "participants": [
+    {
+      "name": "Azuri"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1745830808822,
+      "content": "itu namae marketing bolo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Azuri",
+      "timestamp_ms": 1745829691879,
+      "content": "Jnco kos wedok sing peragain lanang",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3620430637763052494"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Azuri",
+  "is_still_participant": true,
+  "thread_path": "inbox/azuri_1521185255948304",
+  "magic_words": [
+    
+  ]
+}

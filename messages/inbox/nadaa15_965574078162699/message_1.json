@@ -1,0 +1,42 @@
+{
+  "participants": [
+    {
+      "name": "Nadaa.15"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Nadaa.15",
+      "timestamp_ms": 1746884771710,
+      "content": "Okee",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1746883241118,
+      "content": "waduk sak diparinginee",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Nadaa.15",
+      "timestamp_ms": 1746881913337,
+      "content": "Seng ndi kui boss\u00f0\u009f\u00a4\u00a3\u00f0\u009f\u0098\u0082",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3629419018224051932"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Nadaa.15",
+  "is_still_participant": true,
+  "thread_path": "inbox/nadaa15_965574078162699",
+  "magic_words": [
+    
+  ]
+}

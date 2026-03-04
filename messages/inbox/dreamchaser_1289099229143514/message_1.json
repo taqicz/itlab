@@ -1,0 +1,46 @@
+{
+  "participants": [
+    {
+      "name": "Dream chaser"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Dream chaser",
+      "timestamp_ms": 1757305926447,
+      "content": "Eek",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1757305867729,
+      "content": "sorii jer ga sengojo hehe",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Dream chaser",
+      "timestamp_ms": 1744540588545,
+      "content": "Naon",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1744540365696,
+      "content": "ngab",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Dream chaser",
+  "is_still_participant": true,
+  "thread_path": "inbox/dreamchaser_1289099229143514",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "participants": [
+    {
+      "name": "sbrna.a_"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "sbrna.a_",
+      "timestamp_ms": 1761486812830,
+      "content": "iya emg",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1761486344602,
+      "content": "You sent an attachment.",
+      "share": {
+        "link": "https://www.instagram.com/p/DQRWfr9gXT0/?carousel_share_child_media_id=3751878890323291237_62459902997",
+        "share_text": "",
+        "original_content_owner": "ub.parkir"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1759645286553,
+      "content": "siapp metal",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sbrna.a_",
+      "timestamp_ms": 1759644492654,
+      "content": "lanjutkan..",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sbrna.a_",
+      "timestamp_ms": 1759644489734,
+      "content": "keren gt ultrasan bos",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1759642015086,
+      "content": "kelass queen fp",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sbrna.a_",
+      "timestamp_ms": 1759641719548,
+      "content": "kelass kinggg",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3736467795896031900"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1758434666550,
+      "content": "You sent an attachment.",
+      "share": {
+        "link": "https://www.instagram.com/reel/DOyCOEpCaq7/?id=3725049604937984699_59860106865",
+        "share_text": "#school #ultras #mbg #xyzbca #fypp",
+        "original_content_owner": "bimssyoman"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sbrna.a_",
+      "timestamp_ms": 1758356568270,
+      "content": "yah gabisa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1758319636411,
+      "content": "You sent an attachment.",
+      "share": {
+        "link": "https://www.instagram.com/reel/DOvzdqxjyK3/?id=3724421756024201911_4678983875",
+        "share_text": "Mas ini ngajaknya bukan kaleng-kaleng, vibes-nya udah kayak koordinasi supporter timnas \u00f0\u009f\u00a4\u00a3\u00f0\u009f\u0094\u00a5\n\n#futsalmalang #futsalindonesia",
+        "original_content_owner": "ig.futsal"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sbrna.a_",
+      "timestamp_ms": 1757783121205,
+      "content": "ini bukan soal orang lain, tapi soal diri sendiri",
+      "reactions": [
+        {
+          "reaction": "\u00f0\u009f\u0098\u0082",
+          "actor": "taqitalenta"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "sbrna.a_",
+      "timestamp_ms": 1757783109703,
+      "content": "waduh",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1757779073922,
+      "content": "You sent an attachment.",
+      "share": {
+        "link": "https://www.instagram.com/reel/DNswgReXifg/?id=3705549917437962208_4251361857",
+        "share_text": "capo kaplok",
+        "original_content_owner": "giandoniss"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "sbrna.a_",
+  "is_still_participant": true,
+  "thread_path": "inbox/sbrnaa__1718580906197405",
+  "magic_words": [
+    
+  ]
+}

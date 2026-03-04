@@ -1,0 +1,43 @@
+{
+  "participants": [
+    {
+      "name": "Agung Susilo"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Agung Susilo",
+      "timestamp_ms": 1745397044535,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1745396597508,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3616845604862838543"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Agung Susilo",
+      "timestamp_ms": 1745391526227,
+      "content": "Tag po o",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3616845604862838543"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Agung Susilo",
+  "is_still_participant": true,
+  "thread_path": "inbox/agungsusilo_1256602732392598",
+  "magic_words": [
+    
+  ]
+}

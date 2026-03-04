@@ -1,0 +1,35 @@
+{
+  "participants": [
+    {
+      "name": "haqqanidawi"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1749040120730,
+      "content": "wes angel musuh wong iki",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "haqqanidawi",
+      "timestamp_ms": 1749035568130,
+      "content": "kok nakal ngeten anak e abah pon pacaran.....",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3647431798411299248"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "haqqanidawi",
+  "is_still_participant": true,
+  "thread_path": "inbox/haqqanidawi_624079775645466",
+  "magic_words": [
+    
+  ]
+}

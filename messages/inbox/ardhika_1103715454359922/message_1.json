@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "\u00f0\u009d\u0099\u00b0\u00f0\u009d\u009a\u009b\u00f0\u009d\u009a\u008d\u00f0\u009d\u009a\u0091\u00f0\u009d\u009a\u0092\u00f0\u009d\u009a\u0094\u00f0\u009d\u009a\u008a"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1744796302471,
+      "content": "bos",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1744796298559,
+      "content": "ardhika",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1744796296211,
+      "content": "dhik",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "\u00f0\u009d\u0099\u00b0\u00f0\u009d\u009a\u009b\u00f0\u009d\u009a\u008d\u00f0\u009d\u009a\u0091\u00f0\u009d\u009a\u0092\u00f0\u009d\u009a\u0094\u00f0\u009d\u009a\u008a",
+  "is_still_participant": true,
+  "thread_path": "inbox/ardhika_1103715454359922",
+  "magic_words": [
+    
+  ]
+}

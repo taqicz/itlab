@@ -1,0 +1,71 @@
+{
+  "participants": [
+    {
+      "name": "natsoeju"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "natsoeju",
+      "timestamp_ms": 1764477882580,
+      "content": "natsoeju sent an attachment.",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1751968696689,
+      "content": "mbakku sui",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "natsoeju",
+      "timestamp_ms": 1751956943813,
+      "content": "anjaiii",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3671948550880909300"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "natsoeju",
+      "timestamp_ms": 1745240129241,
+      "content": "josjiss",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "natsoeju",
+      "timestamp_ms": 1745240126652,
+      "content": "baiyohh",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "natsoeju",
+      "timestamp_ms": 1745240016475,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1745238293039,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3615643287195147053"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "natsoeju",
+  "is_still_participant": true,
+  "thread_path": "inbox/natsoeju_668226077897502",
+  "magic_words": [
+    
+  ]
+}

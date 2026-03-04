@@ -1,0 +1,105 @@
+{
+  "participants": [
+    {
+      "name": "luna"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766666884962,
+      "content": "hilih",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "luna",
+      "timestamp_ms": 1766658943283,
+      "content": "walahh nek video mah gapapa, nek fto ya jgn",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766655308288,
+      "content": "fotony udah pada bagus km malah merem, nnti ngamok",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766655292489,
+      "content": "yg video la",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "luna",
+      "timestamp_ms": 1766650569927,
+      "content": "kek komisii 3 ituh",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "luna",
+      "timestamp_ms": 1766650555372,
+      "content": "yg fotoo dongg",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766649984550,
+      "content": "video di km semuaa",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "luna",
+      "timestamp_ms": 1766649218424,
+      "content": "ktnya kak taqi yg buat",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766640077135,
+      "content": "bikin badas dong",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "luna",
+      "timestamp_ms": 1766487297050,
+      "content": "wkwkkwkw okii",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766487096161,
+      "content": "sabar, lagi pilih sg aku ne ganteng",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "luna",
+      "timestamp_ms": 1766486683551,
+      "content": "badas mana kak",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3793885054230408354"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "luna",
+  "is_still_participant": true,
+  "thread_path": "inbox/luna_1707307703989329",
+  "magic_words": [
+    
+  ]
+}

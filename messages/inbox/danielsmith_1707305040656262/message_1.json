@@ -1,0 +1,33 @@
+{
+  "participants": [
+    {
+      "name": "Daniel Smith"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Daniel Smith",
+      "timestamp_ms": 1766488229787,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766486368909,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3793885054230408354"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Daniel Smith",
+  "is_still_participant": true,
+  "thread_path": "inbox/danielsmith_1707305040656262",
+  "magic_words": [
+    
+  ]
+}

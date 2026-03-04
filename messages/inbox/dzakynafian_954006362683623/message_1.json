@@ -1,0 +1,60 @@
+{
+  "participants": [
+    {
+      "name": "dzakynafian"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "dzakynafian",
+      "timestamp_ms": 1771935529592,
+      "content": "Okee oke",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "dzakynafian",
+      "timestamp_ms": 1771935517457,
+      "content": "Gk cikk",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1771934849287,
+      "content": "suibuk a kon ketum?",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1771934843037,
+      "content": "nnti tk kabari",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "dzakynafian",
+      "timestamp_ms": 1771932168027,
+      "content": "Kapan tak",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1771929525991,
+      "content": "eh, mau ambil helm ku dong",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "dzakynafian",
+  "is_still_participant": true,
+  "thread_path": "inbox/dzakynafian_954006362683623",
+  "magic_words": [
+    
+  ]
+}

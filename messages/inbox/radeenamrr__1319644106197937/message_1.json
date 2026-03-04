@@ -1,0 +1,82 @@
+{
+  "participants": [
+    {
+      "name": "radeenamrr_"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "radeenamrr_",
+      "timestamp_ms": 1759666538370,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1759647940406,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3736467795896031900"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "radeenamrr_",
+      "timestamp_ms": 1759647474784,
+      "content": "Tag bos",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3736467795896031900"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1756468184931,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3709846454891816442"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "radeenamrr_",
+      "timestamp_ms": 1756468162647,
+      "content": "\u00f0\u009f\u0098\u009c\u00f0\u009f\u00a4\u00b2",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1756468150355,
+      "content": "langgeng langgeng",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1756468143964,
+      "content": "suwun",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "radeenamrr_",
+      "timestamp_ms": 1756468133022,
+      "share": {
+        "link": "https://www.instagram.com/stories/radeenamrr_/3709819690283149400"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "radeenamrr_",
+  "is_still_participant": true,
+  "thread_path": "inbox/radeenamrr__1319644106197937",
+  "magic_words": [
+    
+  ]
+}

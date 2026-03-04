@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "Kenzie Raihan Althaf"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Kenzie Raihan Althaf",
+      "timestamp_ms": 1747306544456,
+      "content": "Waalaikumussalam",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1747261657620,
+      "content": "assalamualaikum kenziee",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Kenzie Raihan Althaf",
+  "is_still_participant": true,
+  "thread_path": "inbox/kenzieraihanalthaf_1669810087744258",
+  "magic_words": [
+    
+  ]
+}

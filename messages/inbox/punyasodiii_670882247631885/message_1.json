@@ -1,0 +1,39 @@
+{
+  "participants": [
+    {
+      "name": "punyasodiii"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "punyasodiii",
+      "timestamp_ms": 1760084134251,
+      "content": "suwunnn taaaaqq",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1760079622753,
+      "content": "hbd dossssss",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1759683521302,
+      "content": "wow",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "punyasodiii",
+  "is_still_participant": true,
+  "thread_path": "inbox/punyasodiii_670882247631885",
+  "magic_words": [
+    
+  ]
+}

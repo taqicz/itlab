@@ -1,0 +1,60 @@
+{
+  "participants": [
+    {
+      "name": "Andrean Noviandi"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Andrean Noviandi",
+      "timestamp_ms": 1762698274673,
+      "content": "Anjayy. Makasi taq",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1762663954289,
+      "content": "hbd bos",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Andrean Noviandi",
+      "timestamp_ms": 1748089616958,
+      "content": "Oit",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1748088004863,
+      "content": "p",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Andrean Noviandi",
+      "timestamp_ms": 1741483257945,
+      "content": "INFO APA PEMAI",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1741470044794,
+      "content": "info",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Andrean Noviandi",
+  "is_still_participant": true,
+  "thread_path": "inbox/andreannoviandi_1294261281971293",
+  "magic_words": [
+    
+  ]
+}

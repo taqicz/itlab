@@ -1,0 +1,96 @@
+{
+  "participants": [
+    {
+      "name": "gesangerss"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "gesangerss",
+      "timestamp_ms": 1755962371561,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1753261099209,
+      "content": "apenih yg diapus",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "gesangerss",
+      "timestamp_ms": 1753250530019,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "gesangerss",
+      "timestamp_ms": 1753250303964,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "gesangerss",
+      "timestamp_ms": 1753249331544,
+      "share": {
+        "link": "https://www.instagram.com/stories/gesangerss/3682844528551645642"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "gesangerss",
+      "timestamp_ms": 1752938076011,
+      "share": {
+        "link": "https://www.instagram.com/stories/gesangerss/3680233558759123531"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "gesangerss",
+      "timestamp_ms": 1752844146847,
+      "content": "jangan salting",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1752844089400,
+      "content": "admin ngehe",
+      "share": {
+        "link": "https://www.instagram.com/stories/gesangerss/3679444305049395077"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "gesangerss",
+      "timestamp_ms": 1752844024936,
+      "share": {
+        "link": "https://www.instagram.com/stories/gesangerss/3679444305049395077"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "gesangerss",
+      "timestamp_ms": 1752077716134,
+      "share": {
+        "link": "https://www.instagram.com/stories/gesangerss/3673016321677721453"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "gesangerss",
+  "is_still_participant": true,
+  "thread_path": "inbox/gesangerss_1567984451254989",
+  "magic_words": [
+    
+  ]
+}

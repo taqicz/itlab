@@ -1,0 +1,32 @@
+{
+  "participants": [
+    {
+      "name": "@yusfluthfi"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "@yusfluthfi",
+      "timestamp_ms": 1761315405821,
+      "content": "suwonn bahh",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1761315318993,
+      "content": "hbd boloo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "@yusfluthfi",
+  "is_still_participant": true,
+  "thread_path": "inbox/yusfluthfi_922368282485761",
+  "magic_words": [
+    
+  ]
+}

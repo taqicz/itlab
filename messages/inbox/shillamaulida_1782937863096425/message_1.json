@@ -1,0 +1,66 @@
+{
+  "participants": [
+    {
+      "name": "shillamaulida"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "shillamaulida",
+      "timestamp_ms": 1756468152068,
+      "content": "udahhh masss",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1756468116781,
+      "content": "raden suruh nge tag po tolong",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1756468106698,
+      "content": "gaisok di repost",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1756468095515,
+      "content": "suwun",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "shillamaulida",
+      "timestamp_ms": 1756468057483,
+      "content": "siapp mass udahh",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "shillamaulida",
+      "timestamp_ms": 1756468048284,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1756468021579,
+      "content": "tag poo",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "shillamaulida",
+  "is_still_participant": true,
+  "thread_path": "inbox/shillamaulida_1782937863096425",
+  "magic_words": [
+    
+  ]
+}

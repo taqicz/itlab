@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "misakilao"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "misakilao",
+      "timestamp_ms": 1742683849927,
+      "content": "Follback lah caakk, seleb men seh wkwk",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "misakilao",
+  "is_still_participant": true,
+  "thread_path": "inbox/misakilao_1482051826514919",
+  "magic_words": [
+    
+  ]
+}

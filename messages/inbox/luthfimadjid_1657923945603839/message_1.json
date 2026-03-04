@@ -1,0 +1,35 @@
+{
+  "participants": [
+    {
+      "name": "Luthfi Madjid"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1746881170722,
+      "content": "Terimakasih kembali mas luthfii atas ilmu2 yg disampaikan temen2 dpm feb, semoga bisa bertemu kembali di lain kesempatan. Sukses selalu \u00f0\u009f\u0094\u00a5\u00f0\u009f\u0094\u00a5",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "Luthfi Madjid",
+      "timestamp_ms": 1746880618915,
+      "content": "Thanks yo taq atas jamuannya",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3629419018224051932"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "Luthfi Madjid",
+  "is_still_participant": true,
+  "thread_path": "inbox/luthfimadjid_1657923945603839",
+  "magic_words": [
+    
+  ]
+}

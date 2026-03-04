@@ -1,0 +1,25 @@
+{
+  "participants": [
+    {
+      "name": "istinah"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1751795623103,
+      "content": "sopo admin e iki",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "istinah",
+  "is_still_participant": true,
+  "thread_path": "inbox/istinah_1565049428215158",
+  "magic_words": [
+    
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "participants": [
+    {
+      "name": "tomo"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1752021190864,
+      "content": "beuh bahaya",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "tomo",
+      "timestamp_ms": 1752020842517,
+      "content": "pasti wes oleh sisan",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "tomo",
+      "timestamp_ms": 1752020838500,
+      "content": "spill ta mmd ub iki",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "tomo",
+      "timestamp_ms": 1752020838050,
+      "content": "iyo a qi",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1751968667434,
+      "content": "mbakku su",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "tomo",
+      "timestamp_ms": 1751959592797,
+      "content": "ngunu a qi saiki mainne",
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3671948550880909300"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "tomo",
+  "is_still_participant": true,
+  "thread_path": "inbox/tomo_1208878823844109",
+  "magic_words": [
+    
+  ]
+}

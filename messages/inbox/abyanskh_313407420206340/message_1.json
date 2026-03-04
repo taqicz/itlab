@@ -1,0 +1,132 @@
+{
+  "participants": [
+    {
+      "name": "abyanskh"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "abyanskh",
+      "timestamp_ms": 1766868831577,
+      "content": "aamiin pak hajii",
+      "reactions": [
+        {
+          "reaction": "\u00e2\u009d\u00a4",
+          "actor": "taqitalenta"
+        }
+      ],
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766857956936,
+      "content": "semoga berkah mabrur mas abyan",
+      "share": {
+        "link": "https://www.instagram.com/stories/abyanskh/3796992734012608909"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1754026167832,
+      "content": "hooh co",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "abyanskh",
+      "timestamp_ms": 1754023088151,
+      "content": "minggu wingi aku nk malang qi awmu lagi kkn jarene",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1754000995071,
+      "content": "te",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1754000987685,
+      "content": "iki ta muleh",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "abyanskh",
+      "timestamp_ms": 1753980255350,
+      "content": "heh yaopo qi wes moleh kkn ta??",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1753975642891,
+      "content": "\u00f0\u009f\u0094\u00a5",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "abyanskh",
+      "timestamp_ms": 1746087111896,
+      "content": "iku qii",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "abyanskh",
+      "timestamp_ms": 1746087106736,
+      "content": "08113603342",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "abyanskh",
+      "timestamp_ms": 1746087101126,
+      "content": "lohh ilang ta",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1745999159256,
+      "content": "njauk wa mu po",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1745999155155,
+      "content": "nndi awmu",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "abyanskh",
+      "timestamp_ms": 1745963481850,
+      "content": "oitt opo qii",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1745931365036,
+      "content": "he yan abyan",
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "abyanskh",
+  "is_still_participant": true,
+  "thread_path": "inbox/abyanskh_313407420206340",
+  "magic_words": [
+    
+  ]
+}

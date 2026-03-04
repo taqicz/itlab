@@ -1,0 +1,33 @@
+{
+  "participants": [
+    {
+      "name": "vina"
+    },
+    {
+      "name": "taqitalenta"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "vina",
+      "timestamp_ms": 1766486649238,
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    },
+    {
+      "sender_name": "taqitalenta",
+      "timestamp_ms": 1766486369001,
+      "share": {
+        "link": "https://www.instagram.com/stories/taqitalenta/3793885054230408354"
+      },
+      "is_geoblocked_for_viewer": false,
+      "is_unsent_image_by_messenger_kid_parent": false
+    }
+  ],
+  "title": "vina",
+  "is_still_participant": true,
+  "thread_path": "inbox/vina_1707305043989595",
+  "magic_words": [
+    
+  ]
+}
